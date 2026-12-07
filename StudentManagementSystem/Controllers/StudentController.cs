@@ -22,6 +22,11 @@ namespace StudentManagementSystem.Controllers
         [ValidateAntiForgeryToken]
         public IActionResult Create(Student student)
         {
+            if (Students.Any(s => s.StudentId == student.StudentId))
+            {
+                ModelState.AddModelError(nameof(Student.StudentId), "A student with this Student ID already exists.");
+            }
+
             if (!ModelState.IsValid)
             {
                 return View(student);

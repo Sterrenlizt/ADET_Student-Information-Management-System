@@ -17,8 +17,11 @@
 
     <div class="mb-3">
         <label asp-for="FullName" class="form-label">Full Name</label>
-        <input asp-for="FullName" type="text" class="form-control" />
-        <span asp-validation-for="FullName" class="text-danger"></span>
+        <input asp-for="FullName" type="text" maxlength="100" class="form-control" placeholder="Dela Cruz, Juan M." />
+        <small class="form-text text-muted">
+            Format: <strong>Surname, First Name M.I.</strong> (e.g., <em>Dela Cruz, Juan M.</em> or <em>Dela Cruz, Juan</em> if no middle initial).
+        </small>
+        <span asp-validation-for="FullName" class="text-danger d-block"></span>
     </div>
 
     <div class="mb-3">
@@ -26,7 +29,7 @@
         <input asp-for="Course" type="text" class="form-control" />
         <span asp-validation-for="Course" class="text-danger"></span>
     </div>
-
+    
     <div class="mb-3">
         <label asp-for="YearLevel" class="form-label">Year Level</label>
         <input asp-for="YearLevel" type="number" min="1" max="4"class="form-control" />
