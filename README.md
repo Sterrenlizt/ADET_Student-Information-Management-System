@@ -68,37 +68,38 @@
 
 
 **Input:**  
-	Student ID: 1  
+
+&#x09;Student ID: 1  
 
 
 
 
-	Full Name: Carlos, Juan A.  
+&#x09;Full Name: Carlos, Juan A.  
 
 
 
 
-	Course: Bachelor of Science in Computer Science  
+&#x09;Course: Bachelor of Science in Computer Science  
 
 
 
 
-	Year Level: 1  
+&#x09;Year Level: 1  
 
 
 
 
-	Email: juancarlos@gmail.com
+&#x09;Email: juancarlos@gmail.com
 
 
 
 **Expected Output:**  
-	Redirects to `/Student` (`Index` view) and displays the newly registered student (`1`, `Carlos, Juan A.`, `Bachelor of Science in Computer Science`, `1`, `juancarlos@gmail.com`) in the **Registered Students** table.
+&#x09;Redirects to `/Student` (`Index` view) and displays the newly registered student (`1`, `Carlos, Juan A.`, `Bachelor of Science in Computer Science`, `1`, `juancarlos@gmail.com`) in the **Registered Students** table.
 
 
 
 **Actual Output:**  
-	Redirected to `localhost:7071/Student` and displayed `1 | Carlos, Juan A. | Bachelor of Science in Computer Science | 1 | juancarlos@gmail.com` in the **Registered Students** table.
+&#x09;Redirected to `localhost:7071/Student` and displayed `1 | Carlos, Juan A. | Bachelor of Science in Computer Science | 1 | juancarlos@gmail.com` in the **Registered Students** table.
 
 
 
@@ -113,33 +114,37 @@
 
 
 **Input:**  
-	Student ID: 2  
+
+&#x09;Student ID: 2  
 
 
 
 
-	Full Name: Berdine, Janine  
+&#x09;Full Name: Berdine, Janine  
 
 
 
 
-	Course: Bachelor of Arts in Performing Arts  
+&#x09;Course: Bachelor of Arts in Performing Arts  
 
 
 
 
-	Year Level: 3  
-	Email: *INCORRECT Input sample used - jberdine@gmail* || **CORRECT Input sample used - jberdine@gmail.com**
+&#x09;Year Level: 3  
+
+
+	
+&#x09;Email: *INCORRECT Input sample used - jberdine@gmail* || **CORRECT Input sample used - jberdine@gmail.com**
 
 
 
 **Expected Output:**  
-	Rejects the submission on `Create`, displays validation error `"Enter a valid email address with a domain (e.g., name@example.com)."`, and does not save the invalid record until a valid email is entered. || **Output sample from CORRECT input samples:** Redirects to `/Student` and shows `2 | Berdine, Janine | Bachelor of Arts in Performing Arts | 3 | jberdine@gmail.com` in the table.
+&#x09;Rejects the submission on `Create`, displays validation error `"Enter a valid email address with a domain (e.g., name@example.com)."`, and does not save the invalid record until a valid email is entered. || **Output sample from CORRECT input samples:** Redirects to `/Student` and shows `2 | Berdine, Janine | Bachelor of Arts in Performing Arts | 3 | jberdine@gmail.com` in the table.
 
 
 
 **Actual Output:**  
-	Rejected `jberdine@gmail` on the **Register Student** page with `"Enter a valid email address with a domain (e.g., name@example.com)."` and, once corrected to `jberdine@gmail.com`, redirected to `localhost:7071/Student` showing `2 | Berdine, Janine | Bachelor of Arts in Performing Arts | 3 | jberdine@gmail.com` in the table.
+&#x09;Rejected `jberdine@gmail` on the **Register Student** page with `"Enter a valid email address with a domain (e.g., name@example.com)."` and, once corrected to `jberdine@gmail.com`, redirected to `localhost:7071/Student` showing `2 | Berdine, Janine | Bachelor of Arts in Performing Arts | 3 | jberdine@gmail.com` in the table.
 
 
 
@@ -152,7 +157,8 @@
 
 
 **Input:**  
-	Student ID: 3  
+
+&#x09;Student ID: 3  
 
 
 &#x09;
@@ -177,12 +183,12 @@
 
 
 **Expected Output:**  
-	Rejects Year Level `5` with validation message (`"Value must be less than or equal to 4."` / `"Year Level must be from 1 to 4."`) and prevents saving until a year level from `1` to `4` is entered. || **Output sample from CORRECT input samples:** Redirects to `/Student` and shows `3 | Miranda, Lin Manuel | Bachelor of Arts in Theatre Arts | 2 | linmanm@gmail.com` in the table.
+&#x09;Rejects Year Level `5` with validation message (`"Value must be less than or equal to 4."` / `"Year Level must be from 1 to 4."`) and prevents saving until a year level from `1` to `4` is entered. || **Output sample from CORRECT input samples:** Redirects to `/Student` and shows `3 | Miranda, Lin Manuel | Bachelor of Arts in Theatre Arts | 2 | linmanm@gmail.com` in the table.
 
 
 
 **Actual Output:**  
-	Rejected Year Level `5` on the **Register Student** page (`"Value must be less than or equal to 4."`) and, after entering valid Year Level `2`, redirected to `localhost:7071/Student` showing `3 | Miranda, Lin Manuel | Bachelor of Arts in Theatre Arts | 2 | linmanm@gmail.com` in the table.
+&#x09;Rejected Year Level `5` on the **Register Student** page (`"Value must be less than or equal to 4."`) and, after entering valid Year Level `2`, redirected to `localhost:7071/Student` showing `3 | Miranda, Lin Manuel | Bachelor of Arts in Theatre Arts | 2 | linmanm@gmail.com` in the table.
 
 
 
